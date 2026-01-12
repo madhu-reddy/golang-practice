@@ -49,3 +49,12 @@ func main() {
 	c.Drive()
 
 }
+
+/*
+When you call l.Drive(), Go automatically converts l (a value of type Lambo) to a pointer (&l) because the Drive method is defined with a pointer receiver.
+When you call l1.Drive(), the method is called directly on the pointer (*Lambo) stored in the Car interface.
+
+l is a struct value, but Go automatically takes its address to call methods with pointer receivers.
+l1 is an interface holding a pointer to a Lambo, so it directly calls methods on the pointer.
+Both can access the Drive and Stop methods seamlessly due to Go's automatic handling of pointer conversions for method calls.
+*/

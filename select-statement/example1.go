@@ -28,3 +28,11 @@ func main() {
 		}
 	}
 }
+
+/*
+The for loop runs twice — once for each message.
+
+The select waits for whichever channel is ready first.
+
+When a value is available on a channel, it is received and printed.
+*/
